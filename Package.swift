@@ -21,8 +21,8 @@ let package = Package(
         // 1️⃣ binary SDK (name must match .xcframework inside the zip)
         .binaryTarget(
             name: "HyphenateChat",
-            url: "https://download-sdk.oss-cn-beijing.aliyuncs.com/downloads/HyphenateChat4_26_1.zip",
-            checksum: "9ef07ff72c52292c3444ad6a6dd4cb5905814acd0cc072949fb79a2c92dfe379"
+            url: "https://download-sdk.oss-cn-beijing.aliyuncs.com/downloads/HyphenateChat4_27_0.zip",
+            checksum: "5dd3a0e27d6f0b43fbd557c8f84d845264372e808a2c57112fc679530d8ad4d7"
         ),
 
         // 2️⃣ wrapper target
